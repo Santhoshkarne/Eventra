@@ -1,0 +1,35 @@
+# Environment variables & secrets (keep .env.example tracked if added)
+.env
+.env.*
+!.env.example
+
+# Go binaries, build outputs, and test/coverage artifacts
+bin/
+dist/
+tmp/
+/api
+/worker
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.txt
+coverage.html
+
+# Logs
+*.log
+
+# Local Docker Compose overrides
+docker-compose.override.yml
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
